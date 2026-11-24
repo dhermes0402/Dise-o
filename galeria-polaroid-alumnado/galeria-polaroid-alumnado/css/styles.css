@@ -1,0 +1,98 @@
+* {
+    box-sizing: border-box;
+}
+
+ul{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-content: space-around;
+    row-gap: 3.5rem;
+}
+
+li{
+    background-color: white;
+    border: 1px solid black;
+    padding: 0.6rem;
+    flex-basis: 21%;
+    list-style: none;
+}
+
+li>a{
+    display: block;
+    text-decoration: none;
+}
+
+li>a::after{
+    content: attr(title);
+    display: block;
+    text-align: center;
+    margin-top: 1rem;
+    color: rgb(92, 14, 14);
+    padding-bottom: 1.2rem;
+
+}
+
+a>img{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+body{
+    background-image: url("../Texture-background/99.jpg");
+}
+
+li:nth-child(1){
+    transform: rotate(-2deg);
+}
+
+li:nth-child(2){
+    transform: rotate(2deg);
+}
+
+li:nth-child(3){
+    transform: rotate(0.8deg);
+}
+
+li:nth-child(4){
+    transform: rotate(2deg);
+}
+
+li:nth-child(5){
+    transform: rotate(4deg);
+}
+
+li:nth-child(6){
+    transform: rotate(0.2deg);
+}
+
+li:nth-child(7){
+    transform: rotate(-2.4deg);
+}
+
+li:nth-child(8){
+    transform: rotate(2deg);
+}
+
+li:nth-child(9){
+    transform: rotate(-1deg);
+}
+
+li:nth-child(10){
+    transform: rotate(2.6deg);
+}
+
+li:nth-child(11){
+    transform: rotate(-1deg);
+}
+
+li:nth-child(12){
+    transform: rotate(0.4deg);
+}
+
+li:hover{
+    transform: rotate(0);
+    transition: 0.01s ease;
+}
