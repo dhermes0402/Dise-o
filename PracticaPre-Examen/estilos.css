@@ -1,0 +1,128 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+header {
+    display: flex;
+    flex-flow: row wrap;
+    background-color: black;
+    color: white;
+    align-items: center;
+    padding: 1rem 1rem;
+}
+
+header > h1{
+    font-size: 3rem;
+
+}
+
+
+header > nav {
+    display: flex;
+    flex-grow: 1;
+    align-items: flex-end;
+    justify-content: flex-end;
+    gap: 3rem;
+    margin-right: 1rem;
+    
+}
+
+header > nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+section > h2{
+    display: flex;
+    justify-content: center;
+    font-size: 2rem;
+    margin: 1rem 0;
+    flex-basis: 100%;
+}
+
+section > article > img{
+    height: auto;
+    width: 100%;
+}
+
+section{
+    display: flex;
+    flex-flow: row wrap;
+}
+
+section > article > p{
+    font-weight: bold;
+    font-size: 2rem;
+    
+}
+
+section > article > h3{
+    margin-top: 1rem;
+}
+
+section > article > h3,
+section > article > p{
+    margin-left: 0.6rem;
+}
+
+
+section > article.item{
+    display: flex;
+    flex-flow: column wrap;
+    background-color: rgb(231, 237, 243);
+    padding: 1rem;
+    position: relative;
+    flex-basis: 100%;
+    
+}
+
+
+
+section > article > span{
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    background-color: rgb(230, 5, 5);
+    color: white;
+    font-weight: bold;
+    font-size: 1.7rem;
+    padding: 0.2rem 0.8rem;
+    border-radius: 0.2rem;
+    
+}
+
+footer {
+    display: flex;
+    flex-flow: row wrap;
+    background-color: rgb(211, 211, 211);
+    padding: 2rem;
+    justify-content: space-between;
+}
+
+footer > p{
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+footer > a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+
+@media all and (min-width: 1024px){
+
+
+    section > article.item {
+        flex-basis: 50%;
+        
+    }
+
+
+}

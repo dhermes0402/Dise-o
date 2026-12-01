@@ -1,10 +1,10 @@
-*{
+* {
     box-sizing: border-box;
 }
 
-body{
+body {
     font-size: 16px;
-    margin:0;
+    margin: 0;
     font-family: 'Montserrat', sans-serif;
 }
 
@@ -15,18 +15,18 @@ header {
     flex-flow: row;
     align-items: center;
     gap: 1rem;
-    padding: 1rem ;
+    padding: 1rem;
 
 }
 
 /* Barra de buscador para ocultar*/
-header > div.input-group{
+header>div.input-group {
     display: none;
 
 }
 
-/* Iconos del header*/ 
-header > nav#icons{
+/* Iconos del header*/
+header>nav#icons {
     display: flex;
     flex-grow: 1;
     justify-content: flex-end;
@@ -36,22 +36,22 @@ header > nav#icons{
 }
 
 /* Iconos de manera individual*/
-header > nav#icons i{
+header>nav#icons i {
     color: white;
 }
 
 /* Logotipo Asos*/
-header > div#logo svg{
+header>div#logo svg {
     width: 18rem;
     height: auto;
 }
 
 
-header > nav#main-menu > input#menu-icon{
+header>nav#main-menu>input#menu-icon {
     display: none;
 }
 
-header#head-asos > nav#main-menu > label{
+header#head-asos>nav#main-menu>label {
     width: 4rem;
     height: 3.5rem;
     display: flex;
@@ -62,8 +62,8 @@ header#head-asos > nav#main-menu > label{
     cursor: pointer;
 }
 
-/* Hamburguesa*/ 
-header#head-asos > nav#main-menu > label > span.line-menu{
+/* Hamburguesa*/
+header#head-asos>nav#main-menu>label>span.line-menu {
 
     top: 1.9rem;
     left: 1rem;
@@ -74,59 +74,59 @@ header#head-asos > nav#main-menu > label > span.line-menu{
 
 }
 
-header#head-asos > nav#main-menu > input#menu-icon:checked + label > span{
+header#head-asos>nav#main-menu>input#menu-icon:checked+label>span {
     background-color: #b81257;
-    
+
 }
 
-header#head-asos > nav#main-menu > input#menu-icon:checked + label + ul#menu{
+header#head-asos>nav#main-menu>input#menu-icon:checked+label+ul#menu {
     left: 0;
     top: 70px;
-    list-style: none;   
-    color: white; 
+    list-style: none;
+    color: white;
 }
 
-header#head-asos > nav#main-menu > ul#menu a {
-    color: white; 
+header#head-asos>nav#main-menu>ul#menu a {
+    color: white;
     font-size: 3rem;
 }
 
 
-header#head-asos > nav#main-menu > input#menu-icon:checked + label + ul#menu li{
+header#head-asos>nav#main-menu>input#menu-icon:checked+label+ul#menu li {
     border-bottom: white solid 1px;
     padding: 2rem;
 }
 
 
-header#head-asos > nav#main-menu > label > span.line-menu:nth-child(1){
+header#head-asos>nav#main-menu>label>span.line-menu:nth-child(1) {
     top: 1.25rem;
 }
 
-header#head-asos > nav#main-menu > label > span.line-menu:nth-child(3){
+header#head-asos>nav#main-menu>label>span.line-menu:nth-child(3) {
     top: 2.5rem;
 }
 
-header#head-asos > nav#main-menu > ul#menu{
+header#head-asos>nav#main-menu>ul#menu {
     position: absolute;
     left: -60vw;
-    top:45px;
+    top: 45px;
     background-color: #2d2d2d;
     z-index: 100;
     width: 60vw;
     height: 100vh;
     padding: 2rem;
-    transition: 0.25s ;
+    transition: 0.25s;
 }
 
 /* El cuerpo entero*/
-section{
+section {
     display: flex;
     flex-flow: row wrap;
 }
 
 
-/* Título*/ 
-section > h2 {
+/* Título*/
+section>h2 {
     display: flex;
     flex-flow: row wrap;
     justify-content: center;
@@ -137,7 +137,7 @@ section > h2 {
 }
 
 /* Toda la sección de articulos*/
-section > article.item {
+section>article.item {
     display: flex;
     flex-flow: column wrap;
     flex-basis: 50%;
@@ -148,23 +148,23 @@ section > article.item {
 }
 
 
-section > article > h3{
+section>article>h3 {
     order: 2;
 }
 
-section > article > p {
+section>article>p {
     order: 3;
     color: rgb(99, 95, 95);
     font-size: 2.5rem;
     font-weight: bold;
 }
 
-section > article > img {
+section>article>img {
     height: auto;
     width: 100%;
 }
 
-section > article > i{
+section>article>i {
     position: absolute;
     background-color: white;
     border-radius: 50%;
@@ -172,20 +172,20 @@ section > article > i{
     top: 3rem;
     right: 3rem;
     font-size: 2.5rem;
-} 
+}
 
-section > article > i:hover {
+section>article>i:hover {
     background-color: #999999;
 }
 
-footer{
+footer {
     display: flex;
     flex-flow: row wrap;
     background-color: #dddddd;
     padding: 1.4rem;
 }
 
-footer nav#additional-menu{
+footer nav#additional-menu {
     display: flex;
     gap: 2.5rem;
     flex-grow: 1;
@@ -193,7 +193,7 @@ footer nav#additional-menu{
     margin-right: 2rem;
 }
 
-footer nav#additional-menu ul{
+footer nav#additional-menu ul {
     display: flex;
     flex-flow: row wrap;
     gap: 2.5rem;
@@ -201,46 +201,46 @@ footer nav#additional-menu ul{
 }
 
 
-footer nav#additional-menu ul > li:first-child {
+footer nav#additional-menu ul>li:first-child {
     border-right: 1px solid black;
     padding-right: 2rem;
 }
 
-footer  nav#additional-menu ul > li#extra{
+footer nav#additional-menu ul>li#extra {
     display: none;
 }
 
-footer > nav#desktop-menu{
+footer>nav#desktop-menu {
     display: none;
 }
 
 
 
 
-@media all and (min-width: 1024px){
-   
+@media all and (min-width: 1024px) {
+
     /* Ocultamos la hamburguesa */
-    header#head-asos > nav#main-menu > label{
+    header#head-asos>nav#main-menu>label {
         display: none;
     }
 
     /*El logo tiene que aparecer en primer lugar*/
-    header > div#logo {
+    header>div#logo {
         order: 1;
     }
 
-    header > nav#main-menu {
+    header>nav#main-menu {
         order: 2;
         flex-grow: 3;
     }
 
-    header > nav#icons {
+    header>nav#icons {
         order: 3;
     }
 
-    header#head-asos > nav#main-menu > ul#menu{
+    header#head-asos>nav#main-menu>ul#menu {
         display: flex;
-        flex-flow: row wrap;
+        flex-flow: row nowrap;
         position: static;
         width: auto;
         height: auto;
@@ -249,35 +249,35 @@ footer > nav#desktop-menu{
         margin: 0;
         gap: 6rem;
         justify-content: flex-end;
-       
+
     }
 
-    header#head-asos > nav#main-menu > ul#menu a{
+    header#head-asos>nav#main-menu>ul#menu a {
         color: white;
-                display: flex;
-        flex-flow: row wrap;
-         border-bottom: 1px solid white;
+
+        font-size: 1.5rem;
+        border-bottom: 1px solid white;
 
     }
 
     /* Logotipo Asos*/
-    header > div#logo svg{
+    header>div#logo svg {
         width: 8rem;
     }
 
-    header > nav#icons{
+    header>nav#icons {
         font-size: 2rem;
-        
+
     }
 
-    section > article.item {
+    section>article.item {
 
         flex-basis: 25%;
- 
+
     }
 
     /*El menú principal crece 3 veces más que el resto de items de la cabecera*/
-    
+
     /* Mostramos las opciones del menú */
 
     /* Los artículos se muestran 4 en cada fila */
